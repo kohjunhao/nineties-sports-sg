@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Nineties SG — 1990–2000 sports cars, Singapore asking</title>
+    <meta
+      name="description"
+      content="Twenty-four iconic sports cars built from 1990 to 2000, with Singapore resale asking prices from sgCarMart and Motorist as of 18 Dec 2026. Asking, not transacted."
+    />
+    <meta name="theme-color" content="#f3ead4" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="fonts/newsreader-5.2.8-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/ibm-plex-sans-5.2.7-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/ibm-plex-mono-5.2.7-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#list">Skip to list</a>
+
+    <header class="nav-mast">
+      <p class="mast-line">Vol. I · 18 December 2026 · Asking, not transacted</p>
+      <h1 class="mast-name">Nineties SG</h1>
+      <nav class="mast-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#list">List</a></li>
+          <li><a href="#method">Method</a></li>
+          <li><a href="#notes">Notes</a></li>
+        </ul>
+      </nav>
+      <hr class="mast-rule double" aria-hidden="true" />
+    </header>
+
+    <section class="inventory" aria-labelledby="inv-kicker">
+      <p class="inventory-kicker" id="inv-kicker">Twenty-four cars. Singapore asking, 18 Dec 2026.</p>
+      <p class="inventory-dek">
+        Iconic sports cars built from 1990 to 2000. Prices are public asking on sgCarMart, Motorist, and dealer Instagram through 2026. Remaining Certificate of Entitlement (COE) moves the number more than the car.
+      </p>
+      <ul class="tally">
+        <li><b>24</b> names</li>
+        <li><b>14</b> with a live ask</li>
+        <li><b>10</b> not listed</li>
+        <li>SGD · classifieds</li>
+      </ul>
+    </section>
+
+    <div class="toolbar" id="list">
+      <div class="toolbar-row" role="toolbar" aria-label="Origin">
+        <span class="toolbar-label">Origin</span>
+        <button type="button" class="filter-btn" data-filter data-value="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-btn" data-filter data-value="Japan" aria-pressed="false">Japan</button>
+        <button type="button" class="filter-btn" data-filter data-value="Italy" aria-pressed="false">Italy</button>
+        <button type="button" class="filter-btn" data-filter data-value="Germany" aria-pressed="false">Germany</button>
+        <button type="button" class="filter-btn" data-filter data-value="Britain" aria-pressed="false">Britain</button>
+        <button type="button" class="filter-btn" data-filter data-value="United States" aria-pressed="false">US</button>
+      </div>
+      <div class="toolbar-row" role="toolbar" aria-label="Listing">
+        <span class="toolbar-label">Board</span>
+        <button type="button" class="filter-btn" data-listed data-value="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-btn" data-listed data-value="yes" aria-pressed="false">Listed</button>
+        <button type="button" class="filter-btn" data-listed data-value="no" aria-pressed="false">Not listed</button>
+      </div>
+      <div class="toolbar-row" role="toolbar" aria-label="Sort">
+        <span class="toolbar-label">Sort</span>
+        <button type="button" class="sort-btn" data-sort data-value="year" aria-pressed="false">Year</button>
+        <button type="button" class="sort-btn" data-sort data-value="price" aria-pressed="true">Ask</button>
+        <button type="button" class="sort-btn" data-sort data-value="name" aria-pressed="false">Name</button>
+        <p class="showing" id="showing">Showing 24</p>
+      </div>
+    </div>
+
+    <div class="catalog" id="catalog"></div>
+
+    <section class="also" aria-labelledby="also-head">
+      <h2 id="also-head">Also in the decade</h2>
+      <ul class="also-list" id="also-list"></ul>
+    </section>
+
+    <section class="method" id="method" aria-labelledby="method-head">
+      <div class="prose">
+        <h2 id="method-head">How to read the number</h2>
+        <p>
+          Every dollar here is an asking price in Singapore dollars, pulled from public classifieds in 2026. It is not a transacted print. Dealers pad. Private sellers sit. A car that asked S$499,000 can trade for less, or not trade.
+        </p>
+        <p>
+          In Singapore the paper is often worth more than the metal. A 1990s sports car on a black plate with a fresh 10-year COE is a different object from the same chassis on the classic-vehicle scheme, or from one with eleven months left. That is why a Boxster prints at S$25,000 and an NSX at S$438,888 on the same board.
+        </p>
+        <ul>
+          <li>Classic scheme: weekend-restricted older cars. The ask is mostly the car.</li>
+          <li>Black plate with a new 10-year COE: you are buying a decade of use. The COE is inside the sticker.</li>
+          <li>Short remaining COE: the ask looks cheap; depreciation per year looks insane. Budget another COE on top.</li>
+        </ul>
+        <p>
+          Parallel-import (PI) cars, ARF, OMV, and whether the unit is a genuine Type R or a dressed Civic all sit behind the headline. Open the source link before you treat the number as real.
+        </p>
+        <p>
+          Cars with no live sgCarMart or Motorist ad in this sweep are marked “No live listing.” That is not a valuation of zero. It means the desk could not print a Singapore ask without inventing one. Unicorns (F50, McLaren F1) would be a collector call, not a classified.
+        </p>
+        <p>
+          Window: model years that were built from 1990 through 2000. Generations that overlap the edges (R32 from 1989, R34 to 2002, S2000 AP1 from 1999) stay on the list when the car people mean is a 90s car. Neighbour ads outside the window (DC5 Integra, AP2 S2000, 575M, GR Supra) are named in the note and left out of the price.
+        </p>
+      </div>
+    </section>
+
+    <section class="notes" id="notes" aria-labelledby="notes-head">
+      <div class="prose">
+        <h2 id="notes-head">Sources</h2>
+        <p>
+          Primary tape: sgCarMart used-car ads and the sgCarMart Instagram shop posts through 2026. Cross-check: Motorist.sg on the F355 Spider. Colour on what actually sits in Singapore: OneShift, 16 Jul 2025, “What ’90s cars can you buy in Singapore today?” Turnpike on the DC2. Shifty and 355Live for worldwide medians where Singapore had no A80 or a thin 355 sample.
+        </p>
+        <p>
+          sgCarMart listings move. An ID in the source line may already be sold. Treat this page as a dated ledger, 18 Dec 2026, not a live feed.
+        </p>
+        <p>
+          This is a catalogue of asking prices. It is not a recommendation to buy, sell, or hold any car.
+        </p>
+      </div>
+    </section>
+
+    <footer class="foot-dense">
+      Nineties SG · Vol. I · 18 December 2026. Twenty-four iconic sports cars, model years 1990–2000, Singapore resale asking in SGD. Type: Newsreader, IBM Plex Sans, IBM Plex Mono. Paint chips are factory-colour stand-ins, not photographs of the listed cars. Sources: sgCarMart, Motorist, OneShift, Turnpike, Shifty, 355Live. Asking is not transacted. Remaining COE, classic scheme, and black-plate status sit inside every number. Not investment advice, not a dealer, not affiliated with sgCarMart.
+    </footer>
+
+    <dialog class="note-dialog" id="note-dialog" aria-labelledby="dialog-title">
+      <form method="dialog">
+        <button class="dialog-close" value="close">Close</button>
+      </form>
+      <h2 id="dialog-title"></h2>
+      <p class="dialog-meta" id="dialog-meta"></p>
+      <p class="dialog-note" id="dialog-note"></p>
+      <p class="dialog-coe" id="dialog-coe"></p>
+      <p class="dialog-src" id="dialog-src"></p>
+    </dialog>
+
+    <noscript>
+      <p class="empty">This catalogue needs JavaScript to draw the 24 cars.</p>
+    </noscript>
+
+    <script src="cars.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
